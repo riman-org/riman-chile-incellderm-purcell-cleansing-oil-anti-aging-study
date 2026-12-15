@@ -866,5 +866,9 @@
       ],
       "conclusion": "L'étude RIMAN RESEARCH confirme que l'INCELLDERM Purcell Cleansing Oil possède un potentiel significatif sur le marché chilien, en particulier parmi les consommateurs aisés, éduqués et professionnellement engagés qui valorisent la rigueur scientifique et la préservation de la barrière cutanée. Avec une moyenne composite de 3,6 et des scores élevés pour le confort post-utilisation (Top-2-Box 88,5 %), le produit répond avec succès aux besoins fondamentaux de nettoyage. Cependant, les défis liés à l'adéquation de la texture dans les microclimats secs, à la valeur perçue par rapport au prix et aux lacunes de distribution doivent être abordés pour améliorer le NPS négatif (-4,0). En renforçant la transparence réglementaire locale et en étendant la présence au détail, RIMAN peut transformer la satisfaction passive en plaidoyer actif, consolidant la position d'INCELLDERM comme source leader d'innovation botanique anti-âge en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
